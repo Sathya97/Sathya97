@@ -1,10 +1,20 @@
-- 👋 Hi, I’m @Sathya97
-- 👀 I’m interested in Machine Learning
-- 🌱 I’m currently working as Assistant Professor at PSG iTECH
-- 💞️ I’m looking to collaborate on projects on ML
-- 📫 How to reach me sathya@psgitech.ac.in
+[![K Sathya — machine learning researcher and educator. Open the interactive portfolio.](profile-cover.png)](https://sathya97.github.io/Sathya97/)
 
-<!---
-Sathya97/Sathya97 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**[Open my interactive portfolio →](https://sathya97.github.io/Sathya97/)** · [Publications](https://sathya97.github.io/Sathya97/#publications) · [LinkedIn](https://www.linkedin.com/in/sathya-jayendran/)
+
+I'm **K Sathya**, a PhD researcher at Anna University and an Assistant Professor of AI and Data Science at PSG Institute of Technology and Applied Research in Coimbatore, India.
+
+**Can a model rank compounds for a protein it has never seen?** My PhD looks at that question through molecular graphs, protein embeddings, and evaluation on held-out kinases. I also build models for medical imaging and supervise undergraduate machine learning projects.
+
+### Selected research
+
+- **Ranking compounds for unseen kinases.** I derived 326,426 within-assay comparisons from 13,174 kinase activity measurements. On 8,644 development comparisons, adding measurements reported as upper or lower bounds showed no clear overall gain.
+- **Knee MRI.** I built a PyTorch pipeline for 12 types of abnormality and checked labels extracted from radiology reports against expert annotations across 4,400+ studies.
+- **Learning from few labeled CT scans.** My coauthors and I combined self-supervised pretraining with meta-learning to outline intracranial hemorrhages. [Read our 2025 paper ↗](https://doi.org/10.1109/ICNGCS64900.2025.11183381)
+
+### On GitHub
+
+- [Mechanism of action prediction](https://github.com/Sathya97/Moa) — using molecular and structural information to study how drugs act.
+- [Speech and language processing](https://github.com/Sathya97/Speech-Language-Processing) — a notebook on sentiment analysis.
+
+I welcome machine learning research collaborations. [sathya@psgitech.ac.in](mailto:sathya@psgitech.ac.in)
